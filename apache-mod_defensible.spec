@@ -7,7 +7,7 @@
 Summary:	An Apache 2.x module intended to block spammers using DNSBL
 Name:		apache-%{mod_name}
 Version:	1.5
-Release:	2
+Release:	3
 Group:		System/Servers
 License:	GPLv2+
 URL:		https://julien.danjou.info/mod_defensible.html
@@ -38,7 +38,7 @@ servers and return a 403 Forbidden page to the client.
 %prep
 
 %setup -q -n %{mod_name}-%{version}
-%patch0 -p1
+%patch 0 -p1
 
 cp %{SOURCE1} %{mod_conf}
 
